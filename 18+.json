@@ -33,6 +33,24 @@
                    "ext": "https://bitbucket.org/yim01/yim01/raw/fae9441abfdc3786931d1749334e6c66a89837ee/fljk2.js" 
                    
                    },
+{
+  "spider": "",
+  "wallpaper": "",
+  "sites": [
+    {
+      "key": "MissAV",
+      "name": "🔞 MissAV",
+      "type": 3,
+      "api": "https://ghproxy.net/https://raw.githubusercontent.com/ShadowDemon1997/CatVodSpiderJS/main/drpy.js",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "ext": "https://ghproxy.net/https://raw.githubusercontent.com/wuheng18/zy/master/js/Missav.js"
+    }
+  ],
+  "lives": [],
+  "parses": []
+}
 
     {
       "key":"chengren",
